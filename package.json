@@ -1,0 +1,24 @@
+{
+  "name": "mindbridge",
+  "version": "1.0.0",
+  "description": "MindBridge - Connect people based on thinking patterns",
+  "private": true,
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "install:all": "npm install && cd frontend && npm install"
+  },
+  "keywords": [
+    "mindbridge",
+    "thinking-patterns",
+    "matching",
+    "collaboration"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
+
